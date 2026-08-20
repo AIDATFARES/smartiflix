@@ -163,10 +163,10 @@ export default function ChannelsPage() {
   }, [selectedTab, searchQuery]);
 
   return (
-    <main className="min-h-screen bg-white text-black pt-24 pb-24 relative overflow-hidden">
+    <main className="min-h-screen bg-background text-text-primary pt-24 pb-24 relative overflow-hidden">
       {/* Background Decorative Glow */}
-      <div className="absolute top-[10%] left-[5%] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(112,0,255,0.06)_0%,transparent_65%)] rounded-full pointer-events-none z-0" />
-      <div className="absolute top-[40%] right-[5%] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(255,0,189,0.04)_0%,transparent_65%)] rounded-full pointer-events-none z-0" />
+      <div className="absolute top-[10%] left-[5%] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(227,36,77,0.06)_0%,transparent_65%)] rounded-full pointer-events-none z-0" />
+      <div className="absolute top-[40%] right-[5%] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(248,104,126,0.04)_0%,transparent_65%)] rounded-full pointer-events-none z-0" />
 
       <div className="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-10 relative z-10">
         
@@ -175,9 +175,9 @@ export default function ChannelsPage() {
           <motion.div 
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
-            className="inline-flex rounded-full border border-[#7000FF]/30 bg-[#7000FF]/5 px-4 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#7000FF] mb-6"
+            className="inline-flex rounded-full border border-[#E3244D]/30 bg-[#E3244D]/5 px-4 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#E3244D] mb-6"
           >
-            <Radio className="w-3.5 h-3.5 mr-2 text-[#7000FF] animate-pulse inline" />
+            <Radio className="w-3.5 h-3.5 mr-2 text-[#E3244D] animate-pulse inline" />
             <span>+50,000 CHANNELS · +120,000 FILMS &amp; SERIES · 200,000+ VODS</span>
           </motion.div>
 
@@ -187,15 +187,15 @@ export default function ChannelsPage() {
             transition={{ delay: 0.1 }}
             className="mt-2 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight"
           >
-            <span className="block text-black">Popular ArgonTV</span>
-            <span className="mt-1 block text-[#7000FF]">Live Channels &amp; VOD.</span>
+            <span className="block text-text-primary">Popular Smartiflix</span>
+            <span className="mt-1 block text-[#E3244D]">Live Channels &amp; VOD.</span>
           </motion.h1>
 
           <motion.p 
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="mx-auto mt-5 max-w-2xl text-base sm:text-lg text-slate-700 leading-relaxed"
+            className="mx-auto mt-5 max-w-2xl text-base sm:text-lg text-text-secondary leading-relaxed"
           >
             Browse our full channel lineup featuring live sports, movies, news, entertainment, and on-demand series in 4K &amp; HD quality from over 150+ countries.
           </motion.p>
@@ -214,36 +214,36 @@ export default function ChannelsPage() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.35, delay: index * 0.05 }}
-                  className="relative min-h-[240px] rounded-2xl border-2 border-slate-100 bg-white px-6 pb-6 pt-14 shadow-sm hover:border-[#7000FF] hover:shadow-lg hover:shadow-[#7000FF]/10 transition-all duration-300 group"
+                  className="relative min-h-[240px] rounded-2xl border-2 border-border-subtle bg-background px-6 pb-6 pt-14 shadow-sm hover:border-[#E3244D] hover:shadow-lg hover:shadow-[#E3244D]/10 transition-all duration-300 group"
                 >
                   {/* Top Floating Badge Icon */}
-                  <span className="absolute left-1/2 top-0 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-white bg-[#7000FF] text-white shadow-md shadow-[#7000FF]/30 group-hover:scale-110 group-hover:bg-primary-500 transition-transform">
+                  <span className="absolute left-1/2 top-0 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-white bg-[#E3244D] text-white shadow-md shadow-[#E3244D]/30 group-hover:scale-110 group-hover:bg-primary-500 transition-transform">
                     <Icon className="h-6 w-6" strokeWidth={2.5} />
                   </span>
 
                   {/* Optional Popular Tag */}
                   {category.tag && (
-                    <span className="absolute right-3 top-3 rounded-full bg-black px-2.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-white shadow-sm">
+                    <span className="absolute right-3 top-3 rounded-full bg-background px-2.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-white shadow-sm">
                       {category.tag}
                     </span>
                   )}
 
-                  <h2 className="text-center text-xl font-extrabold text-black tracking-wide">
+                  <h2 className="text-center text-xl font-extrabold text-text-primary tracking-wide">
                     {category.title}
                   </h2>
 
                   <ul className="mt-4 space-y-2.5">
                     {category.items.map((item) => (
-                      <li key={item} className="flex items-start gap-2.5 text-xs sm:text-sm text-slate-600 leading-tight">
-                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#7000FF]" strokeWidth={2.5} />
+                      <li key={item} className="flex items-start gap-2.5 text-xs sm:text-sm text-text-secondary leading-tight">
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#E3244D]" strokeWidth={2.5} />
                         <span>{item}</span>
                       </li>
                     ))}
                   </ul>
 
-                  <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Total Available</span>
-                    <span className="text-xs font-black text-[#7000FF]">{category.count}</span>
+                  <div className="mt-5 pt-4 border-t border-border-subtle flex items-center justify-between">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-text-secondary">Total Available</span>
+                    <span className="text-xs font-black text-[#E3244D]">{category.count}</span>
                   </div>
                 </motion.article>
               );
@@ -252,46 +252,46 @@ export default function ChannelsPage() {
         </section>
 
         {/* SECTION: Channel Brand Marquee Strip */}
-        <section className="mb-16 rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+        <section className="mb-16 rounded-2xl overflow-hidden border border-border-subtle shadow-sm">
           <BrandMarquee />
         </section>
 
         {/* SECTION 2: Live Channel Explorer */}
-        <section className="bg-white rounded-3xl border-2 border-slate-100 p-6 sm:p-10 shadow-lg shadow-black/5">
+        <section className="bg-background rounded-3xl border-2 border-border-subtle p-6 sm:p-10 shadow-lg shadow-black/5">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-6 mb-8">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-black flex items-center gap-3">
-                <Flame className="w-6 h-6 text-[#7000FF]" />
+              <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-text-primary flex items-center gap-3">
+                <Flame className="w-6 h-6 text-[#E3244D]" />
                 Live Channel Directory Explorer
               </h2>
-              <p className="text-slate-600 text-xs sm:text-sm mt-1">
+              <p className="text-text-secondary text-xs sm:text-sm mt-1">
                 Type a channel name or filter by category to inspect available streams.
               </p>
             </div>
 
             {/* Search Input */}
             <div className="relative w-full lg:w-80">
-              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-600" />
+              <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-text-secondary" />
               <input
                 type="text"
                 placeholder="Search channel or country..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-full bg-slate-50 border border-slate-200 text-xs text-black placeholder-slate-400 focus:outline-none focus:border-[#7000FF] focus:ring-1 focus:ring-[#7000FF] transition-colors"
+                className="w-full pl-10 pr-4 py-2.5 rounded-full bg-background-secondary border border-border-subtle text-xs text-text-primary placeholder-slate-400 focus:outline-none focus:border-[#E3244D] focus:ring-1 focus:ring-[#E3244D] transition-colors"
               />
             </div>
           </div>
 
           {/* Category Tabs */}
-          <div className="flex flex-wrap items-center gap-2 mb-8 border-b border-slate-100 pb-4">
+          <div className="flex flex-wrap items-center gap-2 mb-8 border-b border-border-subtle pb-4">
             {["All", "Sports", "Movies", "Entertainment", "News", "Kids"].map((tab) => (
               <button
                 key={tab}
                 onClick={() => setSelectedTab(tab)}
                 className={`px-4 py-2 rounded-full text-xs font-extrabold uppercase tracking-wider transition-all ${
                   selectedTab === tab
-                    ? "bg-[#7000FF] text-white shadow-md shadow-[#7000FF]/20"
-                    : "bg-white text-slate-500 hover:text-black border border-slate-200"
+                    ? "bg-[#E3244D] text-white shadow-md shadow-[#E3244D]/20"
+                    : "bg-background text-text-secondary hover:text-text-primary border border-border-subtle"
                 }`}
               >
                 {tab}
@@ -309,9 +309,9 @@ export default function ChannelsPage() {
                   initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.95 }}
-                  className="bg-white border-2 border-slate-100 hover:border-[#7000FF] rounded-2xl p-4 flex items-center gap-3.5 transition-all hover:shadow-md hover:shadow-[#7000FF]/10 group"
+                  className="bg-background border-2 border-border-subtle hover:border-[#E3244D] rounded-2xl p-4 flex items-center gap-3.5 transition-all hover:shadow-md hover:shadow-[#E3244D]/10 group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition-transform">
+                  <div className="w-10 h-10 rounded-xl bg-background-secondary border border-border-subtle flex items-center justify-center text-xl shrink-0 group-hover:scale-105 transition-transform">
                     {channel.logo}
                   </div>
                   <div className="flex-1 min-w-0">
@@ -321,17 +321,17 @@ export default function ChannelsPage() {
                         alt={channel.country}
                         className="w-4 h-3 rounded-[2px] object-cover"
                       />
-                      <p className="text-xs font-bold text-black truncate group-hover:text-[#7000FF]">
+                      <p className="text-xs font-bold text-text-primary truncate group-hover:text-secondary-500">
                         {channel.name}
                       </p>
                     </div>
                     <div className="flex items-center gap-2 mt-1.5">
-                      <span className="text-[9px] font-black px-1.5 py-0.5 rounded bg-[#7000FF]/10 text-[#7000FF] border border-[#7000FF]/20">
+                      <span className="text-[9px] font-black px-1.5 py-0.5 rounded bg-[#E3244D]/10 text-[#E3244D] border border-[#E3244D]/20">
                         {channel.quality}
                       </span>
                       {channel.isLive && (
-                        <span className="text-[8px] font-bold text-[#7000FF] flex items-center gap-1">
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#7000FF] animate-pulse" /> LIVE
+                        <span className="text-[8px] font-bold text-[#E3244D] flex items-center gap-1">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#E3244D] animate-pulse" /> LIVE
                         </span>
                       )}
                     </div>
@@ -343,25 +343,25 @@ export default function ChannelsPage() {
         </section>
 
         {/* SECTION 3: CTA Bottom Box */}
-        <section className="mt-16 bg-[#7000FF]/5 rounded-3xl border-2 border-[#7000FF]/20 p-8 sm:p-12 text-center shadow-lg relative overflow-hidden">
+        <section className="mt-16 bg-[#E3244D]/5 rounded-3xl border-2 border-[#E3244D]/20 p-8 sm:p-12 text-center shadow-lg relative overflow-hidden">
           <div className="relative z-10 max-w-2xl mx-auto">
-            <CirclePlay className="w-10 h-10 text-[#7000FF] mx-auto mb-4 animate-bounce" />
-            <h2 className="text-3xl font-black uppercase text-black">Ready to start watching?</h2>
-            <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+            <CirclePlay className="w-10 h-10 text-[#E3244D] mx-auto mb-4 animate-bounce" />
+            <h2 className="text-3xl font-black uppercase text-text-primary">Ready to start watching?</h2>
+            <p className="mt-3 text-text-secondary text-sm sm:text-base leading-relaxed">
               Choose your subscription plan to receive instant access credentials on WhatsApp within minutes.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/pricing"
-                className="px-8 py-4 rounded-full bg-black text-white font-black text-sm uppercase tracking-wider hover:bg-[#7000FF] transition-colors"
+                className="px-8 py-4 rounded-full bg-background text-white font-black text-sm uppercase tracking-wider hover:bg-[#E3244D] transition-colors"
               >
                 View IPTV Subscription Plans
               </Link>
               <a
-                href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%20trial%20for%20argontv%20IPTV."
+                href="https://wa.me/213552069874?text=Hello,%20I%20would%20like%20to%20request%20a%20free%20trial%20for%20smartiflix%20IPTV."
                 target="_blank"
                 rel="noreferrer"
-                className="px-8 py-4 rounded-full bg-white border-2 border-slate-200 text-black font-black text-sm uppercase tracking-wider hover:border-[#7000FF] transition-colors"
+                className="px-8 py-4 rounded-full bg-background border-2 border-border-subtle text-text-primary font-black text-sm uppercase tracking-wider hover:border-[#E3244D] transition-colors"
               >
                 Get Free Trial via WhatsApp
               </a>

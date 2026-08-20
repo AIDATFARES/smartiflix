@@ -2,6 +2,8 @@ import HeroSection from "@/components/home/HeroSection";
 import Link from "next/link";
 
 export const metadata = {
+  title: "Premium 4K IPTV Subscription – Best Live TV & VOD | Smartiflix",
+  description: "Get the ultimate premium 4K IPTV subscription with Smartiflix. Stream +50,000 live channels, live sports, and +120,000 VOD movies & series without buffering. Experience it today!",
   alternates: {
     canonical: "/",
   },
@@ -30,8 +32,8 @@ export default function Home() {
       <MovieStrips />
 
       {/* Sports Tape */}
-      <div className="w-full bg-white pt-12 pb-2 relative z-20">
-        <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-4">All Major Sports & Leagues Live</h3>
+      <div className="w-full bg-background pt-12 pb-2 relative z-20">
+        <p className="text-center text-sm font-bold tracking-widest text-text-secondary uppercase mb-4">All Major Sports & Leagues Live</p>
       </div>
       <BrandMarquee 
         imagesFolder="dawryate2" 
@@ -40,14 +42,14 @@ export default function Home() {
           "Untitled-design-53.webp", "Untitled-design-54.webp", "Untitled-design-55.webp", 
           "Untitled-design-56.webp", "Untitled-design-57.webp", "Untitled-design-58.webp"
         ]}
-        cardClassName="flex-shrink-0 w-[140px] h-[200px] md:w-[200px] md:h-[280px] relative rounded-xl overflow-hidden shadow-2xl border border-black/10 bg-white hover:border-[#7000FF]/60 transition-all duration-300 group"
+        cardClassName="flex-shrink-0 w-[140px] h-[200px] md:w-[200px] md:h-[280px] relative rounded-xl overflow-hidden shadow-2xl border border-border-subtle bg-background hover:border-[#E3244D]/60 transition-all duration-300 group"
         imageClassName="object-cover rounded-xl"
       />
 
       {/* Channel & Installation Quick Links */}
-      <div className="w-full bg-white py-6 px-4 text-center border-t border-black/5 relative z-20">
-        <p className="text-center text-sm md:text-base text-slate-600 max-w-3xl mx-auto">
-          Find the comprehensive <Link prefetch={false} className="font-semibold text-[#7000FF] hover:text-[#f44336]" href="/channels">ArgonTV Channel List</Link> or navigate to our <Link prefetch={false} className="font-semibold text-[#7000FF] hover:text-[#f44336]" href="/installation">ArgonTV Installation Guide</Link> for a quick start.
+      <div className="w-full bg-background py-6 px-4 text-center border-t border-border-subtle relative z-20">
+        <p className="text-center text-sm md:text-base text-text-secondary max-w-3xl mx-auto">
+          Find the comprehensive <Link prefetch={false} className="font-semibold text-[#E3244D] hover:text-[#f44336]" href="/channels">Smartiflix Channel List</Link> or navigate to our <Link prefetch={false} className="font-semibold text-[#E3244D] hover:text-[#f44336]" href="/installation">Smartiflix Installation Guide</Link> for a quick start.
         </p>
       </div>
 
@@ -59,8 +61,8 @@ export default function Home() {
       <DeviceSupport />
       
       {/* Device Logos Marquee */}
-      <div className="w-full bg-white border-t border-black/[0.05] pt-12 pb-6 relative z-10">
-        <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Supported on all your favorite devices</h3>
+      <div className="w-full bg-background border-t border-border-subtle/[0.05] pt-12 pb-6 relative z-10">
+        <p className="text-center text-sm font-bold tracking-widest text-text-secondary uppercase mb-8">Supported on all your favorite devices</p>
         <BrandMarquee 
           imagesFolder="devices" 
           images={[
@@ -76,7 +78,7 @@ export default function Home() {
             "Windows-krooz-tv.webp",
             "xbox-live-krooz-tv.webp"
           ]}
-          cardClassName="flex-shrink-0 w-[160px] h-[80px] md:w-[220px] md:h-[100px] relative bg-white border border-slate-200 rounded-2xl p-4 md:p-6 hover:border-primary-300 transition-all duration-300 shadow-md flex items-center justify-center"
+          cardClassName="flex-shrink-0 w-[160px] h-[80px] md:w-[220px] md:h-[100px] relative bg-white border border-border-subtle rounded-2xl p-4 md:p-6 hover:border-primary-300 transition-all duration-300 shadow-md flex items-center justify-center"
           imageClassName="object-contain drop-shadow-sm"
         />
       </div>

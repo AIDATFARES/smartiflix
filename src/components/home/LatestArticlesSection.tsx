@@ -7,19 +7,19 @@ export default function LatestArticlesSection() {
   const displayPosts = blogPosts.slice(0, 3);
 
   return (
-    <section className="py-20 bg-white text-black relative z-10 border-t border-black/10 overflow-hidden">
+    <section className="py-20 bg-background text-text-primary relative z-10 border-t border-border-subtle overflow-hidden">
       {/* Glow background decoration */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary-600/5 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-14 max-w-3xl mx-auto">
-          <span className="inline-block py-1 px-4 rounded-full bg-[#7000FF]/10 border border-[#7000FF]/30 text-[#7000FF] text-xs font-bold tracking-widest uppercase mb-4">
+          <span className="inline-block py-1 px-4 rounded-full bg-[#E3244D]/10 border border-[#E3244D]/30 text-[#E3244D] text-xs font-bold tracking-widest uppercase mb-4">
             Guides & News
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-black tracking-tight mb-4">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-text-primary tracking-tight mb-4">
             Latest Articles
           </h2>
-          <p className="text-slate-600 text-base sm:text-lg">
+          <p className="text-text-secondary text-base sm:text-lg">
             Stay up to date with the latest IPTV guides, tips, and insights.
           </p>
         </div>
@@ -27,7 +27,7 @@ export default function LatestArticlesSection() {
         <div className={`grid gap-8 mb-14 ${displayPosts.length === 1 ? 'grid-cols-1 max-w-lg mx-auto' : displayPosts.length === 2 ? 'grid-cols-1 md:grid-cols-2 max-w-4xl mx-auto' : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3'}`}>
           {displayPosts.map((post) => (
             <Link href={`/blog/${post.slug}`} key={post.id}>
-              <article className="bg-white rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:-translate-y-2 transition-all duration-300 h-full border border-black/10 hover:border-[#7000FF]/50">
+              <article className="bg-background rounded-2xl overflow-hidden flex flex-col group cursor-pointer hover:-translate-y-2 transition-all duration-300 h-full border border-border-subtle hover:border-[#E3244D]/50">
                 <div className="h-48 relative overflow-hidden shrink-0">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -35,21 +35,21 @@ export default function LatestArticlesSection() {
                     alt={post.title}
                     src={post.coverImage || "/blog/high-quality-iptv-service.webp"}
                   />
-                  <div className="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-white to-transparent"></div>
-                  <span className="absolute top-4 left-4 px-3 py-1 bg-white backdrop-blur-md text-black rounded-full text-xs font-bold border border-black/10">
+                  <div className="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-background to-transparent"></div>
+                  <span className="absolute top-4 left-4 px-3 py-1 bg-background backdrop-blur-md text-text-primary rounded-full text-xs font-bold border border-border-subtle">
                     {post.category}
                   </span>
                 </div>
                 <div className="p-6 flex flex-col flex-grow">
-                  <h3 className="text-lg font-bold leading-snug text-black group-hover:text-[#7000FF] transition-colors mb-3 line-clamp-2">
+                  <h3 className="text-lg font-bold leading-snug text-text-primary group-hover:text-secondary-500 transition-colors mb-3 line-clamp-2">
                     {post.title}
                   </h3>
-                  <p className="text-slate-600 text-sm mb-6 line-clamp-3 flex-grow leading-relaxed">
+                  <p className="text-text-secondary text-sm mb-6 line-clamp-3 flex-grow leading-relaxed">
                     {post.description}
                   </p>
-                  <div className="mt-auto text-slate-500 text-xs font-medium flex items-center justify-between border-t border-black/10 pt-4">
+                  <div className="mt-auto text-text-secondary text-xs font-medium flex items-center justify-between border-t border-border-subtle pt-4">
                     <span>{post.date}</span>
-                    <span className="flex items-center text-[#7000FF] group-hover:translate-x-1 transition-transform font-bold text-sm">
+                    <span className="flex items-center text-[#E3244D] group-hover:translate-x-1 transition-transform font-bold text-sm">
                       Read More
                       <ArrowRight className="w-4 h-4 ml-1" />
                     </span>
@@ -62,7 +62,7 @@ export default function LatestArticlesSection() {
 
         <div className="text-center">
           <Link href="/blog">
-            <button className="bg-black/5 hover:bg-[#7000FF] text-black border border-black/15 hover:border-[#7000FF] px-8 py-3.5 rounded-full font-bold text-sm transition-all duration-300 flex items-center justify-center mx-auto gap-2">
+            <button className="bg-background/5 hover:bg-[#E3244D] text-text-primary border border-border-subtle hover:border-[#E3244D] px-8 py-3.5 rounded-full font-bold text-sm transition-all duration-300 flex items-center justify-center mx-auto gap-2">
               View All Articles
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </button>

@@ -1,0 +1,141 @@
+
+FILE: \src\app\blog\page.tsx
+  L15: <h1 className="font-display-lg text-display-lg text-on-surface mb-4">Latest News &amp; Streaming Tips</h1>
+  L39: <h2 className="font-headline-lg text-headline-lg text-on-surface mb-4 group-hover:text-primary transition-colors">
+  L93: <h2 className="font-headline-lg text-headline-lg text-on-surface mb-4">Never Miss an Update</h2>
+
+FILE: \src\app\blog\[slug]\page.tsx
+  L83: h2: ({ node, ...props }: any) => <h2 className="text-2xl font-bold mt-12 mb-6 text-on-surface" {...props} />,
+  L85: h3: ({ node, ...props }: any) => <h3 className="text-xl font-semibold mt-8 mb-4 text-on-surface" {...props} />,
+  L130: <h1 className="font-display-md md:font-display-lg text-display-md md:text-display-lg text-on-surface mb-6">
+  L168: <h2 className="text-2xl font-bold mb-6 text-on-surface">Frequently Asked Questions</h2>
+  L189: <h2 className="font-headline-lg text-2xl font-bold text-on-surface mb-8">Related Articles</h2>
+  L204: <h3 className="font-title-md text-base font-bold text-on-surface mb-2 line-clamp-2 group-hover:text-primary transition-colors">
+
+FILE: \src\app\channels\page.tsx
+  L231: <h2 className="text-center text-xl font-extrabold text-black tracking-wide">
+  L263: <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-black flex items-center gap-3">
+  L349: <h2 className="text-3xl font-black uppercase text-black">Ready to start watching?</h2>
+
+FILE: \src\app\contact\page.tsx
+  L12: <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L28: <h3 className="font-bold text-xl text-black mb-2">Email Us</h3>
+  L42: <h3 className="font-bold text-xl text-black mb-2">WhatsApp Support</h3>
+  L60: <h3 className="font-bold text-xl text-black mb-2">Response Time</h3>
+  L70: <h2 className="text-2xl font-extrabold text-black mb-8 border-b border-slate-100 pb-6">
+
+FILE: \src\app\dmca\page.tsx
+  L92: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L109: <h2 className="text-2xl font-bold text-black">{index + 1}. {section.title}</h2>
+  L117: <h2 className="text-2xl font-bold text-black">11. Contact</h2>
+
+FILE: \src\app\faq\page.tsx
+  L195: <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-tight">
+  L236: <h2 className="text-xl font-bold text-black">{activeCategory}</h2>
+  L249: <h3 className="text-base sm:text-lg font-bold text-black leading-snug">
+  L277: <h2 className="text-3xl font-bold tracking-tight text-black">Get in Touch with Our Support Team</h2>
+  L302: <h3 className="text-xl font-bold text-black">Send us a message</h3>
+
+FILE: \src\app\how-it-works\page.tsx
+  L23: <h1 className="text-4xl md:text-5xl lg:text-7xl font-black text-white tracking-tight leading-[1.1] mb-6">
+  L43: <h2 className="text-2xl md:text-3xl font-extrabold tracking-tight mb-10 uppercase">
+  L92: <h2 className="text-3xl md:text-5xl font-black text-white mb-6 uppercase tracking-tight drop-shadow-lg">
+
+FILE: \src\app\installation\page.tsx
+  L21: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L37: <h2 className="text-3xl font-extrabold tracking-tight text-black">Quick Start Guide</h2>
+  L48: <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Supported on all your favorite devices</h3>
+  L74: <h2 className="text-2xl font-bold text-black">Need help with setup?</h2>
+  L90: <h3 className="text-xl font-bold text-black">{title}</h3>
+
+FILE: \src\app\page.tsx
+  L36: <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-4">All Major Sports & Leagues Live</h3>
+  L65: <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-8">Supported on all your favorite devices</h3>
+
+FILE: \src\app\privacy-policy\page.tsx
+  L86: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L97: <h2 className="text-2xl font-bold text-black">{section.title}</h2>
+  L104: <h2 className="text-2xl font-bold text-black">10. Contact Us</h2>
+
+FILE: \src\app\refund-policy\page.tsx
+  L100: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L110: <h2 className="text-2xl font-bold text-black">{index + 1}. {section.title}</h2>
+  L117: <h2 className="text-2xl font-bold text-black">9. Contact Us</h2>
+
+FILE: \src\components\home\ChannelCategories.tsx
+  L57: <h2 className="text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-[1.1] animate-fade-up">
+  L80: <h3 className="mb-3 text-xl font-black uppercase text-black">{feature.title}</h3>
+  L111: <h4 className="mb-2 text-[17px] font-bold text-black">{feature.title}</h4>
+
+FILE: \src\components\home\ComparisonSection.tsx
+  L26: <h2 className="text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-[1.1]">
+  L75: <h3 className="text-2xl font-black mb-6 text-center">Smartiflix</h3>
+  L88: <h3 className="text-xl font-bold mb-6 text-center text-slate-400">Cable / Satellite</h3>
+
+FILE: \src\components\home\DeviceSupport.tsx
+  L47: <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-black leading-[1.1] tracking-tight mb-8">
+  L64: <h4 className="font-bold text-black mb-1">Smart TVs</h4>
+  L73: <h4 className="font-bold text-black mb-1">Computers</h4>
+  L82: <h4 className="font-bold text-black mb-1">Set-Top Boxes</h4>
+  L91: <h4 className="font-bold text-black mb-1">Mobile & Tablets</h4>
+
+FILE: \src\components\home\FAQSection.tsx
+  L160: <h2 className="text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-[1.1] animate-fade-up">
+  L202: <h3 className="text-base sm:text-lg font-bold text-black leading-snug">
+
+FILE: \src\components\home\HeroSection.tsx
+  L34: <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-[80px] font-black tracking-tight leading-[1] text-white drop-shadow-2xl mt-4">
+
+FILE: \src\components\home\HowItWorksSection.tsx
+  L16: <h2 className="text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-[1.1]">
+  L45: <h3 className="text-xl font-extrabold text-[#7000FF] mb-3">
+  L111: <h3 className="text-xl font-extrabold text-[#7000FF] mb-3">
+  L146: <h3 className="text-xl font-extrabold text-[#7000FF] mb-3">
+
+FILE: \src\components\home\LatestArticlesSection.tsx
+  L19: <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-black tracking-tight mb-4">
+  L44: <h3 className="text-lg font-bold leading-snug text-black group-hover:text-[#7000FF] transition-colors mb-3 line-clamp-2">
+
+FILE: \src\components\home\MovieStrips.tsx
+  L28: <h2 className="text-3xl md:text-5xl font-extrabold text-black mb-4 tracking-tight">
+  L44: <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-6">50,000+ Premium Live Channels</h3>
+  L50: <h3 className="text-center text-sm font-bold tracking-widest text-slate-400 uppercase mb-2">200,000+ Latest Movies & Series</h3>
+
+FILE: \src\components\home\PricingSection.tsx
+  L99: <h2 className="mt-5 text-4xl md:text-5xl font-extrabold text-black tracking-tight leading-[1.1]">
+  L149: <h3 className="text-2xl font-black text-black">{plan.durationLabel}</h3>
+  L207: <h4 className="text-base font-bold text-black flex items-center justify-center sm:justify-start gap-2">
+
+FILE: \src\components\home\SupportCtaSection.tsx
+  L16: <h2 className="mt-5 text-3xl font-black uppercase italic leading-[0.9] tracking-tight text-black sm:text-4xl">
+
+FILE: \src\components\home\TestimonialsSection.tsx
+  L33: <h2 className="mt-6 text-4xl font-black uppercase leading-[0.98] tracking-tight text-black sm:text-5xl animate-fade-up">
+
+FILE: \src\components\home\WhyIPTVDoorSection.tsx
+  L25: <h2 className="mt-6 text-4xl font-black uppercase leading-[0.98] tracking-tight text-black sm:text-5xl"><span className="block">The Ultimate</span><span className="mt-1 block bg-gradient-to-r from-primary-400 via-primary-400 to-primary-400 bg-clip-text text-transparent">Smartiflix Experience</span></h2>
+
+FILE: \src\components\installation\DeviceSetupGuide.tsx
+  L32: <h2 className="text-3xl font-extrabold tracking-tight text-black sm:text-4xl">Device Setup Instructions</h2>
+  L61: <h3 className="text-2xl font-black text-black sm:text-3xl">{device.title}</h3>
+  L71: <h4 className="font-bold text-black mb-1">Important Note</h4>
+  L106: <h2 className="mb-8 text-center text-3xl font-extrabold tracking-tight text-black sm:text-4xl">Installation FAQ</h2>
+  L112: <h3 className="text-base sm:text-lg font-bold text-black leading-snug">
+  L137: <h4 className="text-lg font-bold text-black sm:text-xl">{title}</h4>
+
+FILE: \src\components\pricing\PricingPageContent.tsx
+  L111: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight">
+  L159: <h3 className="text-2xl font-black text-black">{plan.durationLabel}</h3>
+  L216: <h4 className="text-lg font-bold text-black">Secure Payments & Instant Access</h4>
+  L228: <h2 className="text-center text-3xl font-bold text-black uppercase">Every plan includes</h2>
+  L235: <h3 className="mt-5 text-lg font-bold text-black">{title}</h3>
+  L243: <h2 className="text-center text-3xl font-black text-black uppercase">Billing &amp; Subscription FAQ</h2>
+  L249: <h3 className="text-base sm:text-lg font-bold text-black leading-snug">
+
+FILE: \src\components\reseller\ResellerPageContent.tsx
+  L187: <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.05] tracking-tight text-black">
+  L209: <h2 className="text-3xl sm:text-4xl font-black leading-tight tracking-tight">
+  L245: <h3 className="mt-1 text-2xl font-black text-black">
+  L281: <h2 className="text-center text-3xl sm:text-4xl font-black leading-tight tracking-tight">
+  L297: <h3 className="text-sm font-extrabold uppercase tracking-wider text-black">
+  L311: <h2 className="text-center text-3xl sm:text-4xl font-black leading-tight tracking-tight">

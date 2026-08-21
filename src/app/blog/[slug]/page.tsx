@@ -80,9 +80,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const markdownComponents = {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    h2: ({ node, ...props }: any) => <h2 className="text-2xl font-bold mt-12 mb-6 text-on-surface" {...props} />,
+    h2: ({ node, ...props }: any) => <h2 className="text-2xl font-bold mt-12 mb-6 text-text-primary" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    h3: ({ node, ...props }: any) => <h3 className="text-xl font-semibold mt-8 mb-4 text-on-surface" {...props} />,
+    h3: ({ node, ...props }: any) => <h3 className="text-xl font-semibold mt-8 mb-4 text-text-primary" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     p: ({ node, ...props }: any) => <p className="mb-6 leading-relaxed" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -96,7 +96,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     table: ({ node, ...props }: any) => <div className="overflow-x-auto mb-8"><table className="w-full text-left border-collapse" {...props} /></div>,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    th: ({ node, ...props }: any) => <th className="border-b border-outline-variant py-3 px-4 font-semibold text-on-surface bg-surface-container" {...props} />,
+    th: ({ node, ...props }: any) => <th className="border-b border-outline-variant py-3 px-4 font-semibold text-text-primary bg-surface-container" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     td: ({ node, ...props }: any) => <td className="border-b border-outline-variant/30 py-3 px-4" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -127,10 +127,10 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           <span className="inline-block px-3 py-1 bg-tertiary/20 text-tertiary rounded-full font-label-caps text-label-caps mb-4 w-max border border-tertiary/30">
             {post.category}
           </span>
-          <h1 className="font-display-md md:font-display-lg text-display-md md:text-display-lg text-on-surface mb-6">
+          <h1 className="font-display-md md:font-display-lg text-display-md md:text-display-lg text-text-primary mb-6">
             {post.title}
           </h1>
-          <div className="flex items-center justify-center gap-4 text-on-surface-variant font-label-lg text-label-lg opacity-80">
+          <div className="flex items-center justify-center gap-4 text-text-secondary font-label-lg text-label-lg opacity-80">
             <span>{post.date}</span>
             <span>•</span>
             <span>{post.author}</span>

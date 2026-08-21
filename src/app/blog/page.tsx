@@ -12,8 +12,8 @@ export default function Blog() {
     <main className="flex-grow pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto w-full relative z-10">
       {/* Header */}
       <header className="mb-16 text-center md:text-left">
-        <h1 className="font-display-lg text-display-lg text-on-surface mb-4">Latest News &amp; Streaming Tips</h1>
-        <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        <h1 className="font-display-lg text-display-lg text-text-primary mb-4">Latest News &amp; Streaming Tips</h1>
+        <p className="font-body-lg text-body-lg text-text-secondary max-w-2xl">
           Stay updated with the latest in 4K streaming technology, new channel additions, and guides to optimize your smartiflix experience.
         </p>
       </header>
@@ -36,14 +36,14 @@ export default function Blog() {
                 <span className="inline-block px-3 py-1 bg-tertiary/20 text-tertiary rounded-full font-label-caps text-label-caps mb-4 w-max border border-tertiary/30">
                   {featuredPost.category}
                 </span>
-                <h2 className="font-headline-lg text-headline-lg text-on-surface mb-4 group-hover:text-primary transition-colors">
+                <h2 className="font-headline-lg text-headline-lg text-text-primary mb-4 group-hover:text-primary transition-colors">
                   {featuredPost.title}
                 </h2>
-                <p className="font-body-lg text-body-lg text-on-surface-variant mb-6 line-clamp-3">
+                <p className="font-body-lg text-body-lg text-text-secondary mb-6 line-clamp-3">
                   {featuredPost.description}
                 </p>
                 <div className="flex items-center gap-4 mt-auto">
-                  <span className="text-on-surface font-title-md text-title-md">Read Article</span>
+                  <span className="text-text-primary font-title-md text-title-md">Read Article</span>
                   <ArrowRight className="text-primary w-6 h-6 group-hover:translate-x-2 transition-transform" />
                 </div>
               </div>
@@ -65,18 +65,18 @@ export default function Blog() {
                   src={post.coverImage || ""}
                 />
                 <div className="absolute bottom-0 w-full h-1/2 bg-gradient-to-t from-surface-container-lowest to-transparent"></div>
-                <span className="absolute top-4 left-4 px-2 py-1 bg-surface-container/80 backdrop-blur-md text-on-surface rounded font-label-caps text-label-caps border border-border-subtle">
+                <span className="absolute top-4 left-4 px-2 py-1 bg-surface-container/80 backdrop-blur-md text-text-primary rounded font-label-caps text-label-caps border border-border-subtle">
                   {post.category}
                 </span>
               </div>
               <div className="p-6 flex flex-col flex-grow bg-surface-container-lowest/50">
-                <p className="font-title-md text-title-md text-on-surface mb-3 group-hover:text-primary transition-colors">
+                <p className="font-title-md text-title-md text-text-primary mb-3 group-hover:text-primary transition-colors">
                   {post.title}
                 </p>
-                <p className="font-body-sm text-body-sm text-on-surface-variant mb-4 line-clamp-2">
+                <p className="font-body-sm text-body-sm text-text-secondary mb-4 line-clamp-2">
                   {post.description}
                 </p>
-                <div className="mt-auto text-on-surface-variant font-label-caps text-label-caps opacity-60">
+                <div className="mt-auto text-text-secondary font-label-caps text-label-caps opacity-60">
                   {post.date} • 5 min read
                 </div>
               </div>
@@ -90,13 +90,13 @@ export default function Blog() {
         <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-50 pointer-events-none"></div>
         <div className="relative z-10 max-w-2xl mx-auto">
           <Mail className="w-10 h-10 text-tertiary mb-4 mx-auto" />
-          <h2 className="font-headline-lg text-headline-lg text-on-surface mb-4">Never Miss an Update</h2>
-          <p className="font-body-lg text-body-lg text-on-surface-variant mb-8">
+          <h2 className="font-headline-lg text-headline-lg text-text-primary mb-4">Never Miss an Update</h2>
+          <p className="font-body-lg text-body-lg text-text-secondary mb-8">
             Subscribe to our newsletter for the latest streaming tips, platform updates, and exclusive reseller offers delivered straight to your inbox.
           </p>
           <form className="flex flex-col sm:flex-row gap-4 justify-center" onSubmit={(e) => e.preventDefault()}>
             <input
-              className="bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-lg text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full sm:w-96 transition-all"
+              className="bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-3 font-body-lg text-text-primary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary w-full sm:w-96 transition-all"
               placeholder="Enter your email address"
               type="email"
             />

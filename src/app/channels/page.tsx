@@ -16,7 +16,7 @@ import {
   Tv, 
   Zap, 
   CirclePlay,
-  Flame,
+
   Radio
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -260,10 +260,7 @@ export default function ChannelsPage() {
         <section className="bg-background rounded-3xl border-2 border-border-subtle p-6 sm:p-10 shadow-lg shadow-black/5">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-6 mb-8">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-black uppercase tracking-tight text-text-primary flex items-center gap-3">
-                <Flame className="w-6 h-6 text-[#E3244D]" />
-                Live Channel Directory Explorer
-              </h2>
+
               <p className="text-text-secondary text-xs sm:text-sm mt-1">
                 Type a channel name or filter by category to inspect available streams.
               </p>

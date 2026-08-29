@@ -5,6 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { ArrowLeft } from "lucide-react";
 import ArticleFAQAccordion from "@/components/blog/ArticleFAQAccordion";
+import OfferCard from "@/components/blog/OfferCard";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -90,7 +91,11 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     ol: ({ node, ...props }: any) => <ol className="list-decimal pl-6 mb-6 space-y-2" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    a: ({ node, ...props }: any) => <a className="text-primary-500 hover:text-primary-400 no-underline font-semibold transition-colors" {...props} />,
+    a: ({ node, ...props }: any) => {
+      if (props.href === '/cta-1') return <OfferCard variant={1} />;
+      if (props.href === '/cta-2') return <OfferCard variant={2} />;
+      return <a className="text-primary-500 hover:text-primary-400 no-underline font-semibold transition-colors" {...props} />;
+    },
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     blockquote: ({ node, ...props }: any) => <blockquote className="border-l-4 border-primary pl-4 py-1 mb-6 italic bg-surface-container/30 rounded-r" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any

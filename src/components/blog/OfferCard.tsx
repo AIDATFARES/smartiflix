@@ -3,14 +3,14 @@ import { CirclePlay } from "lucide-react";
 
 export default function OfferCard({ variant }: { variant: 1 | 2 }) {
   const content = variant === 1 ? {
-    title: "Experience NFL Live Like Never Before",
-    description: "Get instant access to live sports networks in 4K & HD. Watch every game without interruptions.",
+    title: "Experience Premium IPTV Streaming in 4K",
+    description: "Get instant access to live channels, movies, and sports in crystal-clear 4K & HD. Watch without interruptions.",
     btnText: "View Subscription Plans",
     btnLink: "/pricing",
   } : {
-    title: "Ready For Game Day?",
-    description: "Ensure a buffer-free experience with our premium IPTV servers. Get your credentials instantly via WhatsApp.",
-    btnText: "Start Your Free Trial",
+    title: "Ready for Superior Picture Quality?",
+    description: "Enjoy buffer-free streaming with our high-bitrate servers and premium bandwidth. Instant setup on all devices.",
+    btnText: "Explore Smartiflix Plans",
     btnLink: "/pricing",
   };
 

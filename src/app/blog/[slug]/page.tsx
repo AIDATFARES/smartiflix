@@ -1,3 +1,4 @@
+import React from "react";
 import { notFound } from "next/navigation";
 import { blogPosts } from "@/data/blog";
 import Link from "next/link";
@@ -85,7 +86,13 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     h3: ({ node, ...props }: any) => <h3 className="text-xl font-semibold mt-8 mb-4 text-text-primary" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    p: ({ node, ...props }: any) => <p className="mb-6 leading-relaxed" {...props} />,
+    p: ({ node, children, ...props }: any) => {
+      // If paragraph contains CTA component
+      if (React.Children.toArray(children).some((child: any) => child?.props?.href === '/cta-1' || child?.props?.href === '/cta-2')) {
+        return <div className="mb-6 leading-relaxed" {...props}>{children}</div>;
+      }
+      return <p className="mb-6 leading-relaxed" {...props}>{children}</p>;
+    },
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     ul: ({ node, ...props }: any) => <ul className="list-disc pl-6 mb-6 space-y-2" {...props} />,
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
